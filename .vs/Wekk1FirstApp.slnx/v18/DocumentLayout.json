@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dacev\\source\\repos\\Wekk1FirstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8184C2DE-4D7F-54B7-767B-A92806312FF5}|Wekk1FirstApp\\Wekk1FirstApp.csproj|c:\\users\\dacev\\source\\repos\\wekk1firstapp\\wekk1firstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8184C2DE-4D7F-54B7-767B-A92806312FF5}|Wekk1FirstApp\\Wekk1FirstApp.csproj|solutionrelative:wekk1firstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dacev\\source\\repos\\Wekk1FirstApp\\Wekk1FirstApp\\Program.cs",
+              "RelativeDocumentMoniker": "Wekk1FirstApp\\Program.cs",
+              "ToolTip": "C:\\Users\\dacev\\source\\repos\\Wekk1FirstApp\\Wekk1FirstApp\\Program.cs",
+              "RelativeToolTip": "Wekk1FirstApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:53:25.233Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

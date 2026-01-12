@@ -1,0 +1,14 @@
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\bin\Debug\net10.0\Wekk1FirstApp.exe
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\bin\Debug\net10.0\Wekk1FirstApp.deps.json
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\bin\Debug\net10.0\Wekk1FirstApp.runtimeconfig.json
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\bin\Debug\net10.0\Wekk1FirstApp.dll
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\bin\Debug\net10.0\Wekk1FirstApp.pdb
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.AssemblyInfoInputs.cache
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.AssemblyInfo.cs
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.csproj.CoreCompileInputs.cache
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.dll
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\refint\Wekk1FirstApp.dll
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.pdb
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\Wekk1FirstApp.genruntimeconfig.cache
+C:\Users\dacev\source\repos\Wekk1FirstApp\Wekk1FirstApp\obj\Debug\net10.0\ref\Wekk1FirstApp.dll
